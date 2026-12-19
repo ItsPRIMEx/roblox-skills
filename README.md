@@ -63,8 +63,26 @@ python bs.py encode . --out out/real_name_town_20s.mp4
 | 🎨 **`claude-animation-skills-main`** | Claude Code animation skill pack with 15 render styles: `/ps2`, `/sims`, `/roblox`, `/anthropic`, `/vox`, `/low-poly`, `/minecraft`, `/zach-3d-films`, `/kurzgesagt`, `/dan-koe`, `/stick-figure`, `/map-route`, `/breakdown`, `/graph`, `/minimalistic-graphics`. |
 | 📄 **`ROBLOX SKILL FILE -20261218T164602Z-1-001`** | Word guides — the *“In This Town”* Claude skill file + how to create with Roblox Studio. |
 | 🎞️ **`real-name-town`** | The finished 20 s short (`real_name_town_20s.mp4`), poster, preview GIF, and the project source that built it. |
+| 📚 **`references`** | 13 viral Roblox story Shorts saved locally (1080p MP4, ~57.5M combined views) + [index and study notes](references/README.md). |
 
 > Some folders contain their original extracted `name/name/` nesting (for example `claude-animation-skills-main/claude-animation-skills-main/` and `town-story-engine-main/town-story-engine-main/`).
+
+---
+
+## 📚 Reference shelf — `references/`
+
+13 viral Roblox story Shorts saved for study — **~57.5M collective views**, 1080p MP4, full index and hook notes in **[`references/README.md`](references/README.md)**.
+
+| Creator | Short | Views |
+|---|---|---:|
+| Dylan Rants | The Sea Monster 🌊 | 19.5M |
+| SensBlox | Zombies Chase Sounds 🧟 | 9.6M |
+| butter blox | The Hours ⌛ | 9.2M |
+| Borky | In My City You CAN'T Goon | 5.1M |
+| Kalemod | The Smoke Alarm Who Cried Wolf 🚨 | 4.7M |
+| Veezex | Black Power 👁️ | 4.6M |
+| Blokaisen | He Only Said "Salmon" 🍙 | 2.3M |
+| + 6 more | Thorfinn edits, HUSS HERO ×2, deejRants, Averix, LoFeRCrafts | — |
 
 ---
 
@@ -82,6 +100,9 @@ python bs.py encode . --out out/real_name_town_20s.mp4
 ```text
 roblox-skills/
 ├── README.md
+├── references/                      13 viral Roblox Shorts + study guide
+│   ├── README.md
+│   └── 01-…13-*.mp4
 ├── real-name-town/
 │   ├── real_name_town_20s.mp4      ⬅ the 20 s short
 │   ├── poster.jpg / preview.gif
