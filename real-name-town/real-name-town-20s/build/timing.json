@@ -1,0 +1,116 @@
+{
+ "source": "kokoro:am_michael+am_adam",
+ "lines": [
+  {
+   "text": "In this town,",
+   "start": 0.12,
+   "end": 1.11
+  },
+  {
+   "text": "never tell anyone",
+   "start": 1.12,
+   "end": 2.04
+  },
+  {
+   "text": "your *real name.*",
+   "start": 2.05,
+   "end": 3.1
+  },
+  {
+   "text": "Then a new",
+   "start": 3.42,
+   "end": 3.91
+  },
+  {
+   "text": "kid moved in.",
+   "start": 3.92,
+   "end": 4.88
+  },
+  {
+   "text": "Nobody warned him.",
+   "start": 5.11,
+   "end": 6.33
+  },
+  {
+   "text": "On his",
+   "start": 6.65,
+   "end": 6.89
+  },
+  {
+   "text": "first day,",
+   "start": 6.9,
+   "end": 7.52
+  },
+  {
+   "text": "a girl asked",
+   "start": 7.69,
+   "end": 8.44
+  },
+  {
+   "text": "his *name.*",
+   "start": 8.45,
+   "end": 9.04
+  },
+  {
+   "text": "He thought,",
+   "start": 9.36,
+   "end": 9.8
+  },
+  {
+   "text": "'What's the harm?'",
+   "start": 9.89,
+   "end": 10.69
+  },
+  {
+   "text": "So he",
+   "start": 10.7,
+   "end": 11.13
+  },
+  {
+   "text": "told her.",
+   "start": 11.14,
+   "end": 11.7
+  },
+  {
+   "text": "Then last week,",
+   "start": 12.12,
+   "end": 13.04
+  },
+  {
+   "text": "another new kid",
+   "start": 13.29,
+   "end": 14.09
+  },
+  {
+   "text": "walked in.",
+   "start": 14.1,
+   "end": 14.81
+  },
+  {
+   "text": "The girl",
+   "start": 15.13,
+   "end": 15.45
+  },
+  {
+   "text": "walked up:",
+   "start": 15.46,
+   "end": 15.9
+  },
+  {
+   "text": "'Hi. What's",
+   "start": 16.02,
+   "end": 16.93
+  },
+  {
+   "text": "your *real name?*'",
+   "start": 16.94,
+   "end": 17.9
+  },
+  {
+   "text": "... *Don't answer.*",
+   "start": 18.36,
+   "end": 19.22
+  }
+ ],
+ "total": 20.0
+}

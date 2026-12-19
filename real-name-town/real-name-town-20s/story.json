@@ -1,0 +1,532 @@
+{
+ "title": "Real Name Town",
+ "logline": "In a town where everyone hides their real name behind a nickname, a new kid tells a girl his \u2014 and by morning she has taken it, leaving one warning for the next new kid: don't answer.",
+ "fps": 30,
+ "tail": 0.78,
+ "seed": 4,
+ "style": {
+  "caption": {
+   "size": 50,
+   "y": 0.725
+  },
+  "clapBursts": false,
+  "saturate": 1.12,
+  "contrast": 1.07,
+  "vignette": 0.5
+ },
+ "cast": {
+  "hero": {
+   "preset": "kid",
+   "shirt": "#18a999",
+   "shirtDesign": "stripe",
+   "accent": "#ffffff",
+   "pants": "#26354f",
+   "hat": "cap",
+   "hatColor": "#f2b705",
+   "backpack": "#8a5a2b"
+  },
+  "girl": {
+   "preset": "girl"
+  },
+  "mayor": {
+   "preset": "mayor",
+   "expr": "grin"
+  },
+  "doctor": {
+   "preset": "doctor"
+  },
+  "teacher": {
+   "preset": "teacher"
+  },
+  "newkid": {
+   "preset": "boy",
+   "backpack": "#e8352e"
+  },
+  "s1": {
+   "preset": "girl",
+   "shirt": "#8e44d6",
+   "shirtDesign": "star",
+   "hair": "buns",
+   "hairColor": "#2e1e12"
+  },
+  "s2": {
+   "preset": "kid",
+   "shirt": "#e67e22",
+   "shirtDesign": "plain",
+   "hat": "beanie",
+   "hatColor": "#2ecc71",
+   "pants": "#34495e"
+  },
+  "s3": {
+   "preset": "noob"
+  },
+  "s4": {
+   "preset": "girl",
+   "shirt": "#f1c40f",
+   "shirtDesign": "plain",
+   "hair": "long",
+   "hairColor": "#3b2716",
+   "skin": "#8d5524"
+  },
+  "s5": {
+   "preset": "boy",
+   "shirt": "#27ae60",
+   "shirtDesign": "plain",
+   "hair": "spiky",
+   "hairColor": "#f4d03f"
+  },
+  "s6": {
+   "preset": "gamer"
+  }
+ },
+ "shots": [
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "In this town,",
+    "never tell anyone",
+    "your *real name.*"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -2,
+      0,
+      5.8
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -2,
+        0,
+        8.5
+       ],
+       "dur": 1
+      },
+      {
+       "do": "headshake",
+       "at": "never tell anyone",
+       "dur": 0.8
+      },
+      {
+       "expr": "nervous",
+       "at": "real name."
+      },
+      {
+       "do": "look",
+       "at": "real name.",
+       "yaw": 0.32,
+       "dur": 0.8
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 3
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "from": "front",
+    "move": "push",
+    "amount": 0.28
+   },
+   "fx": [
+    {
+     "punch": 0.18,
+     "at": "real name."
+    },
+    {
+     "shake": 0.07,
+     "at": "real name.+0.02"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "mood": "day",
+   "lines": [
+    "Then a new",
+    "kid moved in.",
+    "Nobody warned him."
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -9.5,
+      0.3,
+      6.2
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -2.4,
+        0.3,
+        6.2
+       ],
+       "dur": 2.4
+      },
+      {
+       "do": "turn",
+       "at": "Nobody warned him.",
+       "to": "front",
+       "dur": 0.35
+      },
+      {
+       "do": "wave",
+       "at": "Nobody warned him.",
+       "dur": 1.5
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 5
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "from": "front-right",
+    "move": "push",
+    "amount": 0.14
+   },
+   "fx": []
+  },
+  {
+   "set": "classroom",
+   "setOpts": {
+    "board": "WELCOME\nNEW KID!"
+   },
+   "mood": "day",
+   "lines": [
+    "On his",
+    "first day,",
+    "a girl asked",
+    "his *name.*"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "desk2",
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "expr": "surprised",
+       "at": "his name."
+      }
+     ]
+    },
+    "girl": {
+     "spot": "desk3",
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "do": "turn",
+       "to": "hero",
+       "at": "a girl asked",
+       "dur": 0.35
+      },
+      {
+       "do": "talk",
+       "at": "a girl asked+0.2",
+       "dur": 1.3
+      }
+     ]
+    },
+    "s1": {
+     "spot": "desk1",
+     "face": "front",
+     "expr": "smile"
+    },
+    "s5": {
+     "spot": "desk5",
+     "face": "front",
+     "expr": "blank"
+    }
+   },
+   "camera": {
+    "on": [
+     "hero",
+     "girl"
+    ],
+    "shot": "full",
+    "from": "front-left",
+    "move": "push",
+    "amount": 0.2
+   },
+   "fx": [
+    {
+     "say": "Name?",
+     "on": "girl",
+     "at": "a girl asked+0.2",
+     "dur": 1.6
+    },
+    {
+     "punch": 0.14,
+     "at": "his name."
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "setOpts": {
+    "board": "WELCOME\nNEW KID!"
+   },
+   "mood": "day",
+   "lines": [
+    "He thought,",
+    "'What's the harm?'",
+    "So he",
+    "told her."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "desk2",
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "expr": "smirk",
+       "at": "'What's the harm?'"
+      },
+      {
+       "do": "shrug",
+       "at": "'What's the harm?'",
+       "dur": 0.9
+      },
+      {
+       "do": "nod",
+       "at": "So he",
+       "dur": 0.7
+      },
+      {
+       "do": "talk",
+       "at": "told her.",
+       "dur": 0.9
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "from": "front-left",
+    "move": "push",
+    "amount": 0.2
+   },
+   "fx": [
+    {
+     "punch": 0.12,
+     "at": "told her."
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "mood": "day",
+   "in": "zoom",
+   "lines": [
+    "Then last week,",
+    "another new kid",
+    "walked in."
+   ],
+   "cast": {
+    "newkid": {
+     "at": [
+      -9.5,
+      0.3,
+      6.2
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -2.6,
+        0.3,
+        6.2
+       ],
+       "dur": 2.3
+      },
+      {
+       "do": "wave",
+       "at": "walked in.",
+       "dur": 1.3
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 5
+   },
+   "camera": {
+    "on": "newkid",
+    "shot": "full",
+    "from": "front-right",
+    "move": "push",
+    "amount": 0.14
+   },
+   "fx": [
+    {
+     "title": {
+      "text": "LAST WEEK",
+      "style": "banner",
+      "bg": "#ffdc1f",
+      "color": "#111111",
+      "size": 58
+     },
+     "at": "last week,",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "mood": "sunset",
+   "lines": [
+    "The girl",
+    "walked up:",
+    "'Hi. What's",
+    "your *real name?*'"
+   ],
+   "cast": {
+    "girl": {
+     "at": [
+      -6.4,
+      0.3,
+      6.2
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -3.2,
+        0.3,
+        6.2
+       ],
+       "dur": 1.2,
+       "face": "newkid"
+      },
+      {
+       "do": "talk",
+       "at": "'Hi. What's",
+       "dur": 1.6
+      }
+     ]
+    },
+    "newkid": {
+     "at": [
+      -0.6,
+      0.3,
+      6.2
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "expr": "surprised",
+       "at": "walked up:"
+      },
+      {
+       "expr": "nervous",
+       "at": "your real name?"
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 4
+   },
+   "camera": {
+    "on": "girl",
+    "shot": "medium",
+    "from": "front-right",
+    "move": "push",
+    "amount": 0.15,
+    "whip": {
+     "to": [
+      "newkid",
+      "girl"
+     ],
+     "at": "'Hi. What's",
+     "shot": "full",
+     "dur": 0.3,
+     "from": "front"
+    }
+   },
+   "fx": [
+    {
+     "say": "What's your\nreal name?",
+     "on": "girl",
+     "at": "'Hi. What's",
+     "dur": 2.2
+    },
+    {
+     "punch": 0.14,
+     "at": "your real name?"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "mood": "sunset",
+   "lines": [
+    "... *Don't answer.*"
+   ],
+   "cast": {
+    "newkid": {
+     "at": [
+      -0.6,
+      0.3,
+      6.2
+     ],
+     "face": "front",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "headshake",
+       "at": "Don't answer.",
+       "dur": 1.2
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 4
+   },
+   "camera": {
+    "on": "newkid",
+    "shot": "medium",
+    "from": "front",
+    "move": "push",
+    "amount": 0.1,
+    "crash": {
+     "at": "Don't answer.",
+     "dur": 0.36,
+     "shot": "close"
+    }
+   },
+   "fx": [
+    {
+     "glint": "newkid",
+     "at": "Don't answer.+0.42"
+    }
+   ]
+  }
+ ]
+}
